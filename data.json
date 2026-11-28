@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-28T20:34:56.000Z",
+  "updatedAt": "2026-11-28T20:35:35.000Z",
   "boardUrl": "https://claude.ai/artifact/2jvBgFw9sdqPfvrkvmT5s3",
   "launched": false,
   "areas": [
@@ -1255,7 +1255,7 @@
           "text": "Regole del pool fittizio: V4 conta la copertura in articoli; V1 conta al denominatore solo le fonti complete; circa 30 argomenti; fatti chiave proposti da Claude nel fittizio, approvati da Andrea nel pool vero. La prima versione la costruisce Claude in chat, poi modifiche e rigenerazioni le fa Claude Code"
         },
         {
-          "id": "d20261128fa",
+          "id": "d20261128fz",
           "date": "2026-11-28",
           "text": "Per collaudare la Fabbrica, oltre al pool fittizio, si usa un piccolo pool vero di pochi argomenti, non il pool completo"
         }
