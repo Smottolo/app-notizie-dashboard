@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-28T13:43:25.000Z",
+  "updatedAt": "2026-11-28T15:43:37.000Z",
   "boardUrl": "https://claude.ai/artifact/2jvBgFw9sdqPfvrkvmT5s3",
   "launched": false,
   "areas": [
@@ -123,6 +123,7 @@
       ],
       "order": [
         "g:gmwmgm9995kh",
+        "g:g20261128a",
         "g:g20261119a",
         "g:g-pro",
         "a:f6"
@@ -189,6 +190,11 @@
       "id": "g20261119a",
       "area": "content",
       "name": "Fabbrica"
+    },
+    {
+      "id": "g20261128a",
+      "area": "content",
+      "name": "Ufficio notizie"
     }
   ],
   "activities": [
@@ -369,9 +375,78 @@
       "files": []
     },
     {
+      "id": "x20261120v",
+      "area": "content",
+      "group": "g20261128a",
+      "name": "Vedetta",
+      "owner": "Agente",
+      "hint": "Agente quotidiano fuori dalla catena: alimenta il pool ogni giorno e segnala le notizie lampo",
+      "until": "",
+      "status": "todo",
+      "note": "DOCUMENTI DI RIFERIMENTO\n- Cosa deve produrre la Vedetta: 'specifica-pool-v02.md' qui sotto (in particolare la sezione 4, requisiti di qualità). Stesso file nel progetto: agenti/specifica-pool.md\n- Lista delle fonti: https://claude.ai/artifact/ELuFAUJMp6YXsPWo81oKw5\n- Istruzioni operative della Vedetta: da scrivere.\nDal 28/11 sta nell'Ufficio notizie. Ruolo distinto dalla Selezione notizie: la Vedetta raccoglie e raggruppa, la Selezione decide. Il segnale delle notizie lampo lo dà la Vedetta.",
+      "log": [],
+      "tasks": [
+        {
+          "id": "t20261128va",
+          "text": "Capire bene come far funzionare la Vedetta: raccolta quotidiana, filtro delle notizie, schedatura, ricerca all'indietro",
+          "priority": "alta",
+          "due": "",
+          "milestone": "",
+          "done": false,
+          "created": 1795865815301
+        },
+        {
+          "id": "t20261128vb",
+          "text": "Creare la Vedetta e metterla al lavoro",
+          "priority": "media",
+          "due": "",
+          "milestone": "",
+          "done": false,
+          "created": 1795865815302
+        },
+        {
+          "id": "t20261128vc",
+          "text": "Valutare un secondo agente che fa la ricerca sulle notizie passate degli argomenti che gli passa la Vedetta",
+          "priority": "media",
+          "due": "",
+          "milestone": "",
+          "done": false,
+          "created": 1795865815303
+        }
+      ],
+      "open": [],
+      "decisions": [
+        {
+          "id": "d20261120y",
+          "date": "2026-11-20",
+          "text": "Nasce la Vedetta (nome proposto): legge ogni giorno tutte le fonti, mette le notizie nel pool e segnala le notizie lampo (copertura improvvisa, impatto alto, margine stretto). All'inizio segnala ad Andrea e non pubblica da sola"
+        },
+        {
+          "id": "d20261128fb",
+          "date": "2026-11-28",
+          "text": "Come lavora la Vedetta: raccoglie ogni giorno titoli e anteprime dalle fonti scelte (script, anche su GitHub senza il Mac acceso); lavora a fondo (lettura, schedatura) solo sulle notizie riprese da almeno 2 fonti; per gli argomenti vivi fa una ricerca all'indietro sugli articoli passati, così il pool tiene solo argomenti rilevanti. Testo completo solo quando serve. Il lavoro del test di ottobre (albero dei 140 argomenti, script, controllo delle fonti) è la base di partenza"
+        },
+        {
+          "id": "d20261128fc",
+          "date": "2026-11-28",
+          "text": "La Vedetta deve rispettare i requisiti per il pool vero scritti nella specifica del pool (sezione 'Requisiti per il pool vero'): in particolare controllare che ogni argomento abbia un tema solo, perché la Bussola non riconosce gli argomenti troppo generici"
+        }
+      ],
+      "files": [
+        {
+          "id": "u20261128va",
+          "name": "specifica-pool-v02.md",
+          "size": 9984,
+          "type": "text/markdown",
+          "path": "uploads/x20261120v/u20261128va-specifica-pool-v02.md",
+          "added": "2026-11-28T13:43:25.000Z"
+        }
+      ]
+    },
+    {
       "id": "f1",
       "area": "content",
-      "group": "g20261119a",
+      "group": "g20261128a",
       "name": "Bussola (scelta degli argomenti)",
       "owner": "Andrea",
       "hint": "Serbatoio degli argomenti + grading; ora obiettivo Facili",
@@ -695,10 +770,10 @@
     {
       "id": "x20261119a",
       "area": "content",
-      "group": "g20261119a",
+      "group": "g20261128a",
       "name": "Selezione notizie",
       "owner": "Ibrido",
-      "hint": "Ogni giorno: trova le notizie negli argomenti scelti, raggruppa le testate sullo stesso fatto, applica soglia e rilevanza",
+      "hint": "Ogni giorno decide quali notizie degli argomenti scelti diventano articolo (scaletta): perimetro, soglia, rilevanza, storie già aperte",
       "until": "",
       "status": "todo",
       "note": "",
@@ -717,10 +792,26 @@
     {
       "id": "x20261119b",
       "area": "content",
-      "group": "g20261119a",
-      "name": "Lente e raccolta informazioni",
+      "group": "g20261128a",
+      "name": "Lente (valutazione delle fonti)",
       "owner": "Ibrido",
-      "hint": "Valuta le fonti e i materiali scelti e raccoglie le informazioni",
+      "hint": "Valuta la qualità delle fonti e dei materiali; i suoi giudizi li usa la Raccolta informazioni della Fabbrica",
+      "until": "",
+      "status": "todo",
+      "note": "",
+      "log": [],
+      "tasks": [],
+      "open": [],
+      "decisions": [],
+      "files": []
+    },
+    {
+      "id": "x20261128a",
+      "area": "content",
+      "group": "g20261119a",
+      "name": "Raccolta informazioni",
+      "owner": "Ibrido",
+      "hint": "Raccoglie i materiali per le notizie della scaletta, usando i giudizi della Lente",
       "until": "",
       "status": "todo",
       "note": "",
@@ -1361,75 +1452,6 @@
       "open": [],
       "decisions": [],
       "files": []
-    },
-    {
-      "id": "x20261120v",
-      "area": "content",
-      "group": "g-pro",
-      "name": "Vedetta",
-      "owner": "Agente",
-      "hint": "Agente quotidiano fuori dalla catena: alimenta il pool ogni giorno e segnala le notizie lampo",
-      "until": "",
-      "status": "todo",
-      "note": "DOCUMENTI DI RIFERIMENTO\n- Cosa deve produrre la Vedetta: 'specifica-pool-v02.md' qui sotto (in particolare la sezione 4, requisiti di qualità). Stesso file nel progetto: agenti/specifica-pool.md\n- Lista delle fonti: https://claude.ai/artifact/ELuFAUJMp6YXsPWo81oKw5\n- Istruzioni operative della Vedetta: da scrivere.",
-      "log": [],
-      "tasks": [
-        {
-          "id": "t20261128va",
-          "text": "Capire bene come far funzionare la Vedetta: raccolta quotidiana, filtro delle notizie, schedatura, ricerca all'indietro",
-          "priority": "alta",
-          "due": "",
-          "milestone": "",
-          "done": false,
-          "created": 1795865815301
-        },
-        {
-          "id": "t20261128vb",
-          "text": "Creare la Vedetta e metterla al lavoro",
-          "priority": "media",
-          "due": "",
-          "milestone": "",
-          "done": false,
-          "created": 1795865815302
-        },
-        {
-          "id": "t20261128vc",
-          "text": "Valutare un secondo agente che fa la ricerca sulle notizie passate degli argomenti che gli passa la Vedetta",
-          "priority": "media",
-          "due": "",
-          "milestone": "",
-          "done": false,
-          "created": 1795865815303
-        }
-      ],
-      "open": [],
-      "decisions": [
-        {
-          "id": "d20261120y",
-          "date": "2026-11-20",
-          "text": "Nasce la Vedetta (nome proposto): legge ogni giorno tutte le fonti, mette le notizie nel pool e segnala le notizie lampo (copertura improvvisa, impatto alto, margine stretto). All'inizio segnala ad Andrea e non pubblica da sola"
-        },
-        {
-          "id": "d20261128fb",
-          "date": "2026-11-28",
-          "text": "Come lavora la Vedetta: raccoglie ogni giorno titoli e anteprime dalle fonti scelte (script, anche su GitHub senza il Mac acceso); lavora a fondo (lettura, schedatura) solo sulle notizie riprese da almeno 2 fonti; per gli argomenti vivi fa una ricerca all'indietro sugli articoli passati, così il pool tiene solo argomenti rilevanti. Testo completo solo quando serve. Il lavoro del test di ottobre (albero dei 140 argomenti, script, controllo delle fonti) è la base di partenza"
-        },
-        {
-          "id": "d20261128fc",
-          "date": "2026-11-28",
-          "text": "La Vedetta deve rispettare i requisiti per il pool vero scritti nella specifica del pool (sezione 'Requisiti per il pool vero'): in particolare controllare che ogni argomento abbia un tema solo, perché la Bussola non riconosce gli argomenti troppo generici"
-        }
-      ],
-      "files": [
-        {
-          "id": "u20261128va",
-          "name": "specifica-pool-v02.md",
-          "size": 9984,
-          "type": "text/markdown",
-          "path": "uploads/x20261120v/u20261128va-specifica-pool-v02.md",
-          "added": "2026-11-28T13:43:25.000Z"
-        }
-      ]
     }
   ],
   "log": [
@@ -1514,6 +1536,11 @@
       "id": "d20261120x",
       "date": "2026-11-20",
       "text": "Copertura: restiamo sull'Italia, ma entrano anche i grandi fatti del mondo che vale la pena raccontare (Stati Uniti, Russia, Unione europea, grandi aziende come Nvidia), anche senza aggancio italiano"
+    },
+    {
+      "id": "d20261128u",
+      "date": "2026-11-28",
+      "text": "Nasce l'Ufficio notizie (decide cosa raccontare): Vedetta, Bussola, Selezione notizie, Lente. La Fabbrica (produce gli articoli) parte dalla scaletta della Selezione; al posto della Lente c'è Raccolta informazioni, che usa i giudizi della Lente. Vedetta e Selezione restano ruoli distinti; il segnale delle notizie lampo lo dà la Vedetta"
     }
   ],
   "archive": [
