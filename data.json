@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-28T15:43:37.000Z",
+  "updatedAt": "2026-11-28T20:34:56.000Z",
   "boardUrl": "https://claude.ai/artifact/2jvBgFw9sdqPfvrkvmT5s3",
   "launched": false,
   "areas": [
@@ -50,11 +50,19 @@
     {
       "id": "content",
       "name": "Contenuti",
-      "progress": 1,
+      "progress": 2,
       "milestones": [
         {
           "id": "m20261119a",
           "name": "Argomenti palestra scelti"
+        },
+        {
+          "id": "m20261128a",
+          "name": "Ufficio digitale v0 (prima bozza)"
+        },
+        {
+          "id": "m20261128b",
+          "name": "Primi agenti collegati all'ufficio (Vedetta e Bussola)"
         },
         {
           "id": "m20261119e",
@@ -382,7 +390,7 @@
       "owner": "Agente",
       "hint": "Agente quotidiano fuori dalla catena: alimenta il pool ogni giorno e segnala le notizie lampo",
       "until": "",
-      "status": "todo",
+      "status": "doing",
       "note": "DOCUMENTI DI RIFERIMENTO\n- Cosa deve produrre la Vedetta: 'specifica-pool-v02.md' qui sotto (in particolare la sezione 4, requisiti di qualità). Stesso file nel progetto: agenti/specifica-pool.md\n- Lista delle fonti: https://claude.ai/artifact/ELuFAUJMp6YXsPWo81oKw5\n- Istruzioni operative della Vedetta: da scrivere.\nDal 28/11 sta nell'Ufficio notizie. Ruolo distinto dalla Selezione notizie: la Vedetta raccoglie e raggruppa, la Selezione decide. Il segnale delle notizie lampo lo dà la Vedetta.",
       "log": [],
       "tasks": [
@@ -410,8 +418,9 @@
           "priority": "media",
           "due": "",
           "milestone": "",
-          "done": false,
-          "created": 1795865815303
+          "done": true,
+          "created": 1795865815303,
+          "doneAt": "2026-11-28"
         }
       ],
       "open": [],
@@ -430,6 +439,16 @@
           "id": "d20261128fc",
           "date": "2026-11-28",
           "text": "La Vedetta deve rispettare i requisiti per il pool vero scritti nella specifica del pool (sezione 'Requisiti per il pool vero'): in particolare controllare che ogni argomento abbia un tema solo, perché la Bussola non riconosce gli argomenti troppo generici"
+        },
+        {
+          "id": "d20261128va",
+          "date": "2026-11-28",
+          "text": "Niente agente archivista separato: la ricerca sul passato delle notizie resta nella stazione Contesto e retroscena"
+        },
+        {
+          "id": "d20261128vb",
+          "date": "2026-11-28",
+          "text": "La raccolta quotidiana della Vedetta (solo parte robot: titoli, link, date, anteprime pubbliche) parte dal 29/11 alle 7 circa"
         }
       ],
       "files": [
@@ -776,8 +795,18 @@
       "hint": "Ogni giorno decide quali notizie degli argomenti scelti diventano articolo (scaletta): perimetro, soglia, rilevanza, storie già aperte",
       "until": "",
       "status": "todo",
-      "note": "",
-      "log": [],
+      "note": "Documento di brainstorming: https://claude.ai/artifact/YEDWA1tWHnzq2XVaJWndct",
+      "log": [
+        {
+          "id": "l20261128sa",
+          "date": "2026-11-28",
+          "text": "Scritto il documento di brainstorming della Selezione notizie",
+          "detail": "Sei controlli in ordine per ogni notizia (esclusioni, perimetro, soglia, storia già aperta, rilevanza, limiti del giorno) → articolo nuovo, aggiornamento, breve o scartata. Punteggio di rilevanza della singola notizia calcolato da script con i dati del pool; notizie lampo segnalate dalla Vedetta; collaudo con confronto su 40 notizie decise da Andrea. https://claude.ai/artifact/YEDWA1tWHnzq2XVaJWndct",
+          "files": [],
+          "source": "chat",
+          "created": 1795898096002
+        }
+      ],
       "tasks": [],
       "open": [
         {
@@ -1224,6 +1253,11 @@
           "id": "d20261128fc",
           "date": "2026-11-28",
           "text": "Regole del pool fittizio: V4 conta la copertura in articoli; V1 conta al denominatore solo le fonti complete; circa 30 argomenti; fatti chiave proposti da Claude nel fittizio, approvati da Andrea nel pool vero. La prima versione la costruisce Claude in chat, poi modifiche e rigenerazioni le fa Claude Code"
+        },
+        {
+          "id": "d20261128fa",
+          "date": "2026-11-28",
+          "text": "Per collaudare la Fabbrica, oltre al pool fittizio, si usa un piccolo pool vero di pochi argomenti, non il pool completo"
         }
       ],
       "files": [
@@ -1276,6 +1310,122 @@
       "open": [],
       "decisions": [],
       "files": []
+    },
+    {
+      "id": "x20261128u",
+      "area": "content",
+      "group": "g-pro",
+      "name": "Ufficio digitale",
+      "owner": "Ibrido",
+      "hint": "Il sito-ufficio dove lavorano e si vedono gli agenti: stanze, omini, centralino (Vercel + Supabase + GitHub Actions)",
+      "until": "",
+      "status": "doing",
+      "note": "Brief v0 (architettura e messa in opera): https://claude.ai/artifact/YNMZc8XqSASqpkWnPx4sC9\nNota di partenza nel progetto: claude/ufficio-digitale-v0.md\nBrief grafica 3D e brief primi agenti: nei file qui sotto (anche nel progetto, cartella claude/).\nRepo privato: app-notizie-ufficio. Si costruisce con Claude in VS Code; le chat su Claude preparano i brief, per non sprecare crediti in VS Code.",
+      "log": [
+        {
+          "id": "l20261128ua",
+          "date": "2026-11-28",
+          "text": "Scritto il brief dell'ufficio digitale v0",
+          "detail": "Sito privato separato dalla dashboard: stanze (stanza di Andrea con lavagna verso la dashboard, Ufficio notizie, Caporedazione, Ufficio verifiche, Fabbrica, Sala prove), una scrivania per agente, centralino di messaggi tra Andrea e agenti e tra agenti. Architettura GitHub + Vercel + Supabase + GitHub Actions, database con 5 tabelle e permessi solo per Andrea, 7 fasi di messa in opera con un agente di prova. https://claude.ai/artifact/YNMZc8XqSASqpkWnPx4sC9",
+          "files": [],
+          "source": "chat",
+          "created": 1795898096002
+        },
+        {
+          "id": "l20261128ub",
+          "date": "2026-11-28",
+          "text": "Costruito con Claude in VS Code l'ufficio digitale: prima bozza approvata",
+          "detail": "Andrea soddisfatto come prima bozza; da sistemare più avanti.",
+          "files": [],
+          "source": "chat",
+          "created": 1795898096002
+        },
+        {
+          "id": "l20261128uc",
+          "date": "2026-11-28",
+          "text": "Scritto il brief per la grafica 3D dell'ufficio",
+          "detail": "Palazzo low-poly visto da fuori (effetto casa delle bambole), si entra nelle stanze; un omino per agente che si comporta secondo il suo stato nel database; lavoro su un ramo separato con anteprima Vercel; modelli 3D gratuiti con licenza libera.",
+          "files": [
+            "u20261128ua"
+          ],
+          "source": "chat",
+          "created": 1795898096002
+        },
+        {
+          "id": "l20261128ud",
+          "date": "2026-11-28",
+          "text": "Scritto il brief per i primi agenti veri collegati all'ufficio (Vedetta e Bussola)",
+          "detail": "Libreria comune con cui gli agenti parlano all'ufficio, Vedetta ogni mattina alle 7 circa (solo raccolta), Bussola sul pool fittizio con classifica sulla scrivania, pulsante Avvia. Andrea: non era esattamente quello che intendeva, da riprendere.",
+          "files": [
+            "u20261128ub"
+          ],
+          "source": "chat",
+          "created": 1795898096002
+        }
+      ],
+      "tasks": [],
+      "open": [
+        {
+          "id": "o20261128ua",
+          "text": "Agenti collegati a catena: ogni stazione, finito il suo lavoro, avvia la successiva (non solo a orario o a mano)",
+          "done": false
+        },
+        {
+          "id": "o20261128ub",
+          "text": "Più articoli al giorno: come far lavorare la Fabbrica su molte notizie insieme",
+          "done": false
+        },
+        {
+          "id": "o20261128uc",
+          "text": "Chiarire cosa intendeva Andrea per collegare gli omini agli agenti veri, prima di eseguire il brief dei primi agenti",
+          "done": false
+        }
+      ],
+      "decisions": [
+        {
+          "id": "d20261128ua",
+          "date": "2026-11-28",
+          "text": "Struttura dell'ufficio: stanza di Andrea (lavagna con la dashboard), Ufficio notizie, Caporedazione, Ufficio verifiche, Fabbrica. Andrea deve poter vedere cosa fa e produce ogni agente, parlare con ognuno, e gli agenti devono parlarsi tra loro"
+        },
+        {
+          "id": "d20261128ub",
+          "date": "2026-11-28",
+          "text": "Stack: GitHub (repo privato), Vercel (sito), Supabase (database, login, messaggi), GitHub Actions (agenti). Tutto gratis; gli agenti con AI useranno l'abbonamento Claude di Andrea (token OAuth), senza API a pagamento"
+        },
+        {
+          "id": "d20261128uc",
+          "date": "2026-11-28",
+          "text": "L'ufficio è un sito nuovo e separato dalla dashboard; in futuro la dashboard entrerà nell'ufficio"
+        },
+        {
+          "id": "d20261128ud",
+          "date": "2026-11-28",
+          "text": "Grafica: ufficio 3D low-poly visto da fuori, con un omino per agente"
+        },
+        {
+          "id": "d20261128ue",
+          "date": "2026-11-28",
+          "text": "Il codice lo scrive Claude in VS Code; le chat su Claude preparano brief chiari, per consumare meno crediti in VS Code"
+        }
+      ],
+      "files": [
+        {
+          "id": "u20261128ua",
+          "name": "brief-ufficio-v1-grafica.md",
+          "size": 11946,
+          "type": "text/markdown",
+          "path": "uploads/x20261128u/u20261128ua-brief-ufficio-v1-grafica.md",
+          "added": "2026-11-28T20:34:56.000Z"
+        },
+        {
+          "id": "u20261128ub",
+          "name": "brief-ufficio-v2-primi-agenti.md",
+          "size": 13103,
+          "type": "text/markdown",
+          "path": "uploads/x20261128u/u20261128ub-brief-ufficio-v2-primi-agenti.md",
+          "added": "2026-11-28T20:34:56.000Z"
+        }
+      ]
     },
     {
       "id": "f6",
@@ -1466,11 +1616,26 @@
     }
   ],
   "files": [],
-  "tasks": [],
+  "tasks": [
+    {
+      "id": "t20261128ca",
+      "text": "Trovare una strategia per consumare meno crediti Claude: un nuovo modo di collaborare tra chat, VS Code e agenti",
+      "priority": "alta",
+      "due": "",
+      "milestone": "",
+      "done": false,
+      "created": 1795898096002
+    }
+  ],
   "open": [
     {
       "id": "o1",
       "text": "Fonti con licenza, accordi con editori e parere legale: da valutare prima del lancio pubblico",
+      "done": false
+    },
+    {
+      "id": "o20261128ca",
+      "text": "Coordinare i 4 agenti dell'Ufficio notizie (Vedetta, Bussola, Selezione, Lente) e definire come collaborano tra loro gli agenti",
       "done": false
     }
   ],
@@ -1541,6 +1706,11 @@
       "id": "d20261128u",
       "date": "2026-11-28",
       "text": "Nasce l'Ufficio notizie (decide cosa raccontare): Vedetta, Bussola, Selezione notizie, Lente. La Fabbrica (produce gli articoli) parte dalla scaletta della Selezione; al posto della Lente c'è Raccolta informazioni, che usa i giudizi della Lente. Vedetta e Selezione restano ruoli distinti; il segnale delle notizie lampo lo dà la Vedetta"
+    },
+    {
+      "id": "d20261128ca",
+      "date": "2026-11-28",
+      "text": "Prima si collaudano le stazioni una per una, poi si fa girare la Fabbrica intera"
     }
   ],
   "archive": [
