@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-28T11:15:46.838Z",
+  "updatedAt": "2026-11-28T11:34:14.000Z",
   "boardUrl": "https://claude.ai/artifact/2jvBgFw9sdqPfvrkvmT5s3",
   "launched": false,
   "areas": [
@@ -941,26 +941,9 @@
           "priority": "media",
           "due": "",
           "milestone": "",
-          "done": false,
-          "created": 1795196432940
-        },
-        {
-          "id": "t20261120fe",
-          "text": "Se il test regge, allargare il pool a 12 mesi e a tutte le fonti approvate",
-          "priority": "media",
-          "due": "",
-          "milestone": "",
-          "done": false,
-          "created": 1795196432941
-        },
-        {
-          "id": "t20261128pa",
-          "text": "Assegnare agli argomenti le 21.455 notizie del test rimaste 'da assegnare'",
-          "priority": "media",
-          "due": "",
-          "milestone": "",
-          "done": false,
-          "created": 1795863689408
+          "done": true,
+          "created": 1795196432940,
+          "doneAt": "2026-11-28"
         }
       ],
       "open": [
@@ -990,7 +973,8 @@
         {
           "id": "o20261128pb",
           "text": "Cominciare subito a raccogliere ogni giorno i titoli dagli RSS di tutte le fonti, così i mesi futuri sono completi anche per le fonti senza archivio?",
-          "done": false
+          "done": true,
+          "doneAt": "2026-11-28"
         },
         {
           "id": "o20261128pc",
@@ -1000,7 +984,8 @@
         {
           "id": "o20261128pd",
           "text": "Ridimensionare il pool dei 12 mesi? Proposta: passato corto (settembre-novembre 2026, solo dalle fonti con sitemap, poche ore di computer) + raccolta quotidiana da RSS e sitemap da subito, così la finestra cresce da sola fino a 12 mesi senza scavare nel passato con la Wayback (lenta e incompleta). Prima chiarire di quanto passato ha bisogno la Bussola (V4 e temi stagionali)",
-          "done": false
+          "done": true,
+          "doneAt": "2026-11-28"
         }
       ],
       "decisions": [
@@ -1033,6 +1018,11 @@
           "id": "d20261128pa",
           "date": "2026-11-28",
           "text": "Le 21.455 notizie del test senza argomento restano 'da assegnare' finché non c'è un metodo affidabile: l'assegnazione automatica per somiglianza sbaglia circa metà delle volte"
+        },
+        {
+          "id": "d20261128fa",
+          "date": "2026-11-28",
+          "text": "Cambio di approccio sul pool: non si ricostruiscono 12 mesi scavando nel passato. Per far partire subito Bussola e Fabbrica si crea un pool fittizio in due versioni (ideale e realistica, con difetti messi apposta), con argomenti veri presi dall'albero di ottobre e dati simulati segnati come tali. Dove la Bussola si \"lamenta\" si corregge la specifica del pool, che diventa il modello per il pool vero. Il pool vero lo costruisce nel frattempo la Vedetta, giorno per giorno"
         }
       ],
       "files": []
@@ -1247,6 +1237,11 @@
           "id": "d20261120y",
           "date": "2026-11-20",
           "text": "Nasce la Vedetta (nome proposto): legge ogni giorno tutte le fonti, mette le notizie nel pool e segnala le notizie lampo (copertura improvvisa, impatto alto, margine stretto). All'inizio segnala ad Andrea e non pubblica da sola"
+        },
+        {
+          "id": "d20261128fb",
+          "date": "2026-11-28",
+          "text": "Come lavora la Vedetta: raccoglie ogni giorno titoli e anteprime dalle fonti scelte (script, anche su GitHub senza il Mac acceso); lavora a fondo (lettura, schedatura) solo sulle notizie riprese da almeno 2 fonti; per gli argomenti vivi fa una ricerca all'indietro sugli articoli passati, così il pool tiene solo argomenti rilevanti. Testo completo solo quando serve. Il lavoro del test di ottobre (albero dei 140 argomenti, script, controllo delle fonti) è la base di partenza"
         }
       ],
       "files": []
@@ -1543,6 +1538,38 @@
         "created": 1795124426925
       },
       "archivedAt": "2026-11-19T21:42:18.000Z",
+      "reason": "deleted"
+    },
+    {
+      "id": "z20261128fa",
+      "kind": "tasks",
+      "from": "f2",
+      "item": {
+        "id": "t20261120fe",
+        "text": "Se il test regge, allargare il pool a 12 mesi e a tutte le fonti approvate",
+        "priority": "media",
+        "due": "",
+        "milestone": "",
+        "done": false,
+        "created": 1795196432941
+      },
+      "archivedAt": "2026-11-28T11:34:14.000Z",
+      "reason": "deleted"
+    },
+    {
+      "id": "z20261128fb",
+      "kind": "tasks",
+      "from": "f2",
+      "item": {
+        "id": "t20261128pa",
+        "text": "Assegnare agli argomenti le 21.455 notizie del test rimaste 'da assegnare'",
+        "priority": "media",
+        "due": "",
+        "milestone": "",
+        "done": false,
+        "created": 1795863689408
+      },
+      "archivedAt": "2026-11-28T11:34:14.000Z",
       "reason": "deleted"
     }
   ]
