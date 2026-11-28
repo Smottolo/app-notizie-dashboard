@@ -650,6 +650,14 @@
       ],
       "files": [
         {
+          "id": "u20261120a",
+          "name": "bussola-agente-v04 (superato).md",
+          "size": 18473,
+          "type": "text/markdown",
+          "path": "uploads/f1/u20261120a-bussola-agente.md",
+          "added": "2026-11-20T17:36:15.000Z"
+        },
+        {
           "id": "u20261119a",
           "name": "Argomenti.pdf",
           "size": 552546,
@@ -1128,6 +1136,14 @@
         }
       ],
       "files": [
+        {
+          "id": "u20261128fa",
+          "name": "pool-fittizio-LEGGIMI-v01 (superato).md",
+          "size": 2446,
+          "type": "text/markdown",
+          "path": "uploads/f2/u20261128fa-pool-fittizio-LEGGIMI.md",
+          "added": "2026-11-28T11:58:53.000Z"
+        },
         {
           "id": "u20261128fb",
           "name": "confronto-ideale-realistico.csv",
@@ -1739,36 +1755,6 @@
         "created": 1795863689408
       },
       "archivedAt": "2026-11-28T11:34:14.000Z",
-      "reason": "deleted"
-    },
-    {
-      "id": "z20261128ba",
-      "kind": "files",
-      "from": "f1",
-      "item": {
-        "id": "u20261120a",
-        "name": "bussola-agente.md",
-        "size": 18473,
-        "type": "text/markdown",
-        "path": "uploads/f1/u20261120a-bussola-agente.md",
-        "added": "2026-11-20T17:36:15.000Z"
-      },
-      "archivedAt": "2026-11-28T13:43:25.000Z",
-      "reason": "deleted"
-    },
-    {
-      "id": "z20261128fc",
-      "kind": "files",
-      "from": "f2",
-      "item": {
-        "id": "u20261128fa",
-        "name": "pool-fittizio-LEGGIMI.md",
-        "size": 2446,
-        "type": "text/markdown",
-        "path": "uploads/f2/u20261128fa-pool-fittizio-LEGGIMI.md",
-        "added": "2026-11-28T11:58:53.000Z"
-      },
-      "archivedAt": "2026-11-28T13:43:25.000Z",
       "reason": "deleted"
     }
   ]
