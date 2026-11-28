@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-28T13:15:25.000Z",
+  "updatedAt": "2026-11-28T13:43:25.000Z",
   "boardUrl": "https://claude.ai/artifact/2jvBgFw9sdqPfvrkvmT5s3",
   "launched": false,
   "areas": [
@@ -377,7 +377,7 @@
       "hint": "Serbatoio degli argomenti + grading; ora obiettivo Facili",
       "until": "",
       "status": "doing",
-      "note": "File Argomenti: https://claude.ai/artifact/JuJx6EG8SuXkAu7qDNokRz\nBussola v0.1 (grading degli argomenti): https://claude.ai/artifact/7eBqx6dGdtYQSoYR72xQtF\nProfilo della Bussola in uso: Prototipo (solo facilità e rischio, filtro perle, 3-5 argomenti palestra).\nDomande per più avanti (sport, esteri, cronaca giudiziaria, Vaticano, fact-checking, partiti e sondaggi; pesi, testate di confronto, Google Trends, soglie, calibrazione, script): sono nelle sezioni Domande aperte dei due documenti, tolte da Da decidere il 19/11.\nCopia di lavoro Bussola (dal 19/11, da qui si va alla v0.4): https://claude.ai/artifact/LVmzvEHGQZRiXECPreXGN3",
+      "note": "DOCUMENTI DI RIFERIMENTO (v0.5, 28/11/2026)\n- Istruzioni per l'agente Bussola v0.5: file 'bussola-agente-v05.md' qui sotto e nel progetto (agenti/bussola-agente.md). È il documento da dare agli agenti.\n- Documento di progetto, con il ragionamento: https://claude.ai/artifact/LVmzvEHGQZRiXECPreXGN3 (in cima le novità della v0.5)\n- Script e regole: cartella pool-notizie sul Mac, bussola/bussola.py e bussola/REGOLE-BUSSOLA-v0.5.md\n- Collaudo sul pool fittizio: file 'riepilogo-bussola-v05.md' qui sotto. Non ancora collaudata su un pool reale.\nProfilo in uso: Bilanciato (niente perle, niente Facili, niente palestra dal 28/11).\n\nSTORICO\nFile Argomenti: https://claude.ai/artifact/JuJx6EG8SuXkAu7qDNokRz\nBussola v0.1 (grading degli argomenti): https://claude.ai/artifact/7eBqx6dGdtYQSoYR72xQtF\nDomande per più avanti (sport, esteri, cronaca giudiziaria, Vaticano, fact-checking, partiti e sondaggi; pesi, testate di confronto, Google Trends, soglie, calibrazione, script): sono nelle sezioni Domande aperte dei due documenti, tolte da Da decidere il 19/11.",
       "log": [
         {
           "id": "l20261116a",
@@ -666,20 +666,20 @@
           "added": "2026-11-18T23:35:31.000Z"
         },
         {
-          "id": "u20261120a",
-          "name": "bussola-agente.md",
-          "size": 18473,
-          "type": "text/markdown",
-          "path": "uploads/f1/u20261120a-bussola-agente.md",
-          "added": "2026-11-20T17:36:15.000Z"
-        },
-        {
           "id": "u20261128bc",
           "name": "riepilogo-bussola-v05.md",
           "size": 8796,
           "type": "text/markdown",
           "path": "uploads/f1/u20261128bc-riepilogo-bussola-v05.md",
           "added": "2026-11-28T13:15:25.000Z"
+        },
+        {
+          "id": "u20261128bd",
+          "name": "bussola-agente-v05.md",
+          "size": 19561,
+          "type": "text/markdown",
+          "path": "uploads/f1/u20261128bd-bussola-agente-v05.md",
+          "added": "2026-11-28T13:43:25.000Z"
         }
       ],
       "doneKind": "paused"
@@ -875,7 +875,7 @@
       "hint": "Catalogo delle fonti, usato da Bussola e Lente",
       "until": "",
       "status": "doing",
-      "note": "Le schede di grading degli argomenti raccolgono le fonti trovate (campo fonti_trovate): usarle come base per l'elenco fonti.",
+      "note": "DOCUMENTI DI RIFERIMENTO (28/11/2026)\n- Specifica del pool v0.2: file 'specifica-pool-v02.md' qui sotto e nel progetto (agenti/specifica-pool.md). Dice quali dati deve avere il pool e con quale qualità minima: è il documento da dare alla Vedetta e alla Bussola.\n- Documento di lavoro della specifica: https://claude.ai/artifact/73GEVnksm5S1qhyT5a2Pc4\n- Pool fittizio v0.2 (esempio completo, ideale e realistico): cartella pool-notizie/pool-fittizio sul Mac, istruzioni nel file 'pool-fittizio-LEGGIMI-v02.md' qui sotto\n- Lista delle 212 fonti: https://claude.ai/artifact/ELuFAUJMp6YXsPWo81oKw5\n\nLe schede di grading degli argomenti raccolgono le fonti trovate (campo fonti_trovate): usarle come base per l'elenco fonti.",
       "log": [
         {
           "id": "l20261120fa",
@@ -1129,20 +1129,28 @@
       ],
       "files": [
         {
-          "id": "u20261128fa",
-          "name": "pool-fittizio-LEGGIMI.md",
-          "size": 2446,
-          "type": "text/markdown",
-          "path": "uploads/f2/u20261128fa-pool-fittizio-LEGGIMI.md",
-          "added": "2026-11-28T11:58:53.000Z"
-        },
-        {
           "id": "u20261128fb",
           "name": "confronto-ideale-realistico.csv",
           "size": 2828,
           "type": "text/csv",
           "path": "uploads/f2/u20261128fb-confronto-ideale-realistico.csv",
           "added": "2026-11-28T11:58:53.000Z"
+        },
+        {
+          "id": "u20261128fd",
+          "name": "specifica-pool-v02.md",
+          "size": 9984,
+          "type": "text/markdown",
+          "path": "uploads/f2/u20261128fd-specifica-pool-v02.md",
+          "added": "2026-11-28T13:43:25.000Z"
+        },
+        {
+          "id": "u20261128ff",
+          "name": "pool-fittizio-LEGGIMI-v02.md",
+          "size": 2580,
+          "type": "text/markdown",
+          "path": "uploads/f2/u20261128ff-pool-fittizio-LEGGIMI-v02.md",
+          "added": "2026-11-28T13:43:25.000Z"
         }
       ]
     },
@@ -1347,7 +1355,7 @@
       "hint": "Agente quotidiano fuori dalla catena: alimenta il pool ogni giorno e segnala le notizie lampo",
       "until": "",
       "status": "todo",
-      "note": "",
+      "note": "DOCUMENTI DI RIFERIMENTO\n- Cosa deve produrre la Vedetta: 'specifica-pool-v02.md' qui sotto (in particolare la sezione 4, requisiti di qualità). Stesso file nel progetto: agenti/specifica-pool.md\n- Lista delle fonti: https://claude.ai/artifact/ELuFAUJMp6YXsPWo81oKw5\n- Istruzioni operative della Vedetta: da scrivere.",
       "log": [],
       "tasks": [
         {
@@ -1396,7 +1404,16 @@
           "text": "La Vedetta deve rispettare i requisiti per il pool vero scritti nella specifica del pool (sezione 'Requisiti per il pool vero'): in particolare controllare che ogni argomento abbia un tema solo, perché la Bussola non riconosce gli argomenti troppo generici"
         }
       ],
-      "files": []
+      "files": [
+        {
+          "id": "u20261128va",
+          "name": "specifica-pool-v02.md",
+          "size": 9984,
+          "type": "text/markdown",
+          "path": "uploads/x20261120v/u20261128va-specifica-pool-v02.md",
+          "added": "2026-11-28T13:43:25.000Z"
+        }
+      ]
     }
   ],
   "log": [
@@ -1722,6 +1739,36 @@
         "created": 1795863689408
       },
       "archivedAt": "2026-11-28T11:34:14.000Z",
+      "reason": "deleted"
+    },
+    {
+      "id": "z20261128ba",
+      "kind": "files",
+      "from": "f1",
+      "item": {
+        "id": "u20261120a",
+        "name": "bussola-agente.md",
+        "size": 18473,
+        "type": "text/markdown",
+        "path": "uploads/f1/u20261120a-bussola-agente.md",
+        "added": "2026-11-20T17:36:15.000Z"
+      },
+      "archivedAt": "2026-11-28T13:43:25.000Z",
+      "reason": "deleted"
+    },
+    {
+      "id": "z20261128fc",
+      "kind": "files",
+      "from": "f2",
+      "item": {
+        "id": "u20261128fa",
+        "name": "pool-fittizio-LEGGIMI.md",
+        "size": 2446,
+        "type": "text/markdown",
+        "path": "uploads/f2/u20261128fa-pool-fittizio-LEGGIMI.md",
+        "added": "2026-11-28T11:58:53.000Z"
+      },
+      "archivedAt": "2026-11-28T13:43:25.000Z",
       "reason": "deleted"
     }
   ]
