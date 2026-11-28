@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-28T11:34:14.000Z",
+  "updatedAt": "2026-11-28T11:36:55.000Z",
   "boardUrl": "https://claude.ai/artifact/2jvBgFw9sdqPfvrkvmT5s3",
   "launched": false,
   "areas": [
@@ -944,6 +944,15 @@
           "done": true,
           "created": 1795196432940,
           "doneAt": "2026-11-28"
+        },
+        {
+          "id": "t20261128fa",
+          "text": "Creare il pool fittizio (versione ideale e versione realistica con difetti) sulla base di una specifica ricavata dai criteri della Bussola",
+          "priority": "alta",
+          "due": "",
+          "milestone": "",
+          "done": false,
+          "created": 1795865815300
         }
       ],
       "open": [
@@ -1230,7 +1239,35 @@
       "status": "todo",
       "note": "",
       "log": [],
-      "tasks": [],
+      "tasks": [
+        {
+          "id": "t20261128va",
+          "text": "Capire bene come far funzionare la Vedetta: raccolta quotidiana, filtro delle notizie, schedatura, ricerca all'indietro",
+          "priority": "alta",
+          "due": "",
+          "milestone": "",
+          "done": false,
+          "created": 1795865815301
+        },
+        {
+          "id": "t20261128vb",
+          "text": "Creare la Vedetta e metterla al lavoro",
+          "priority": "media",
+          "due": "",
+          "milestone": "",
+          "done": false,
+          "created": 1795865815302
+        },
+        {
+          "id": "t20261128vc",
+          "text": "Valutare un secondo agente che fa la ricerca sulle notizie passate degli argomenti che gli passa la Vedetta",
+          "priority": "media",
+          "due": "",
+          "milestone": "",
+          "done": false,
+          "created": 1795865815303
+        }
+      ],
       "open": [],
       "decisions": [
         {
