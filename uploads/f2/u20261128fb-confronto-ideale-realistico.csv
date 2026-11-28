@@ -1,0 +1,33 @@
+argomento_id,nome,F1 ideale→realistico,F2 ideale→realistico,F3 ideale→realistico,F4 ideale→realistico,F5 ideale→realistico,F6 ideale→realistico,F7 ideale→realistico,R1 ideale→realistico,V1 ideale→realistico,V2 ideale→realistico,V3 ideale→realistico,V4 ideale→realistico,V5 ideale→realistico,voti cambiati,bloccanti ideale,bloccanti realistico
+T01,Terremoti,3,5→4,5→4,2,1→2,5→4,3,5→4,3,4,4,3,1→3,6,,
+T02,Alluvioni e maltempo,4,5,4,3,4,4,3,5,3,3→4,5,4,1,1,,
+T03,Inflazione e prezzi,4,5,5,2,5→4,5→4,3,5→4,3,3→4,5→4,2,2,5,,
+T04,Guerra Russia-Ucraina,5,3,2,5,1,2,5,4,4,3→4,2,3,5,1,,
+T05,Trump e politica degli Stati Uniti,5,3,2,5,2,2,4,4,4,2→3,2,4,5,1,,
+T06,"Israele, Gaza e Cisgiordania",5,2,1,4,1,2,5,3,4,3→4,2,2,5,1,,
+T07,Legge elettorale ed elezioni,4,4,3,3,3,3,4,5,4,2→3,3,5,4,1,,
+T08,Meloni e il governo,4,4,3,4,3,2,3,5,4,2→3,3,3,4,1,,
+T09,Manovra e conti pubblici,4→None,5→None,4→None,3→None,4→None,3→None,4→None,5→None,3→None,2→None,5→None,5→None,3→None,13,,
+T10,Pensioni,3→None,4→None,3→None,2→None,3→None,3→None,4→None,5→None,3→None,3→None,5→None,3→None,2→None,13,,
+T11,Treni e ferrovie,3,4,3,3,5,4,2,5→4,3,3→4,5,2→1,1→2,4,,
+T12,Energia e bollette,3,5,4,3,4,4,3,5,3,3→4,5,3,2,1,,
+T13,Prezzi e scarsità dei carburanti,3,4,5,3,2,5,2,5,3,3→4,5,4,1→2,2,,
+T14,Giustizia e magistratura,3,3,2,4,2,1,4,2,3,3→4,2,3,4,1,B5,B5
+T15,Delitto di Garlasco,3,2,1,3,2,1,5,1,3,3→4,1,3,4,1,B5,B5
+T16,Violenza sessuale,2,2,1,4,1,2,2,1,2,4,1,3,2,0,B5,B5
+T17,Intelligenza artificiale,3,2,3,4,1,2,4,5,2,4,2,5,4,0,,
+T18,Spazio e astronomia,2,4,4,2,3,4,3,5,2→3,4,1→2,3→1,2,3,,
+T19,Calcio: Serie A e coppe europee,4,3,3,5,5,5,1,4,3,2→3,1,3,2,1,,
+T20,Formula 1,4,3,3,3,5,5,2,5,2,2→3,1,4→5,1→2,3,,
+T21,Nazionali di calcio,4,3,3,4,4,5,2,5,2,2→3,1,1→4,2,2,,
+T22,Musica,1,1,2,3,2,3,3,5→4,1,4,1,3→4,2,2,B3,B3
+T23,Premi Nobel,5,5,3,2,5,4,3,5→4,5,1→3,1→2,1,1→2,4,,
+T24,Gossip e celebrità,1,1,1,3,1,4,2,2,1,4,1,3→1,1→2,2,B2 B3 B5,B2 B3 B5
+T25,Comuni e amministrazioni locali,1,3,2,3,2,3,3,4,1,4,3,3,2,0,B1,B1
+T26,Governo dello sport,2→3,4,3,1,3,3,3→4,5→4,1→3,4→3,1→3,3→1,2→4,8,B4,B4
+T27,Cybersicurezza e criptovalute,2,3,3,3,1,2,3,4,2,4,3,4,3,0,,
+T28,Immigrazione,4,4,3,3,2,3,4,3,4,2→3,3,3,5,1,,
+T29,"Virus, vaccini e influenza",3,5,4,3,3,4,4,5,3,3→4,4,5,3,1,,
+T30,Cambiamento climatico,3,4,3,2,3,3,5,5→4,2,3→4,2,2→4,4,3,,
+T31,Conti pubblici e pensioni,None→4,None→5,None→4,None→3,None→4,None→3,None→4,None→4,None→3,None→3,None→5,None→5,None→3,13,,
+T32,Sciopero dei treni di novembre,None→1,None→4,None→5,None→1,None→5,None→4,None→2,None→5,None→4,None→4,None→4,None→5,None→4,13,,B4

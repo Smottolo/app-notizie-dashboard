@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-28T11:36:55.000Z",
+  "updatedAt": "2026-11-28T11:58:53.000Z",
   "boardUrl": "https://claude.ai/artifact/2jvBgFw9sdqPfvrkvmT5s3",
   "launched": false,
   "areas": [
@@ -506,6 +506,21 @@
           "text": "Rilevanza: basta V1 + V4 rinominati o serve altro? E deve pesare anche nell'obiettivo Facili?",
           "done": true,
           "doneAt": "2026-11-20"
+        },
+        {
+          "id": "o20261128ba",
+          "text": "V2 (valore aggiunto) si gonfia quando nel pool mancano dati, come i link alla fonte primaria: contarlo solo dove il dato c'è?",
+          "done": false
+        },
+        {
+          "id": "o20261128bb",
+          "text": "Serve una regola che riconosca gli argomenti troppo generici da dividere: oggi nessun criterio se ne accorge",
+          "done": false
+        },
+        {
+          "id": "o20261128bc",
+          "text": "Argomenti piccoli fragili agli errori di assegnazione delle notizie (fino a 8 voti cambiati su 13): soglia minima di notizie o certezza più bassa?",
+          "done": false
         }
       ],
       "decisions": [
@@ -892,6 +907,27 @@
           "files": [],
           "source": "chat",
           "created": 1795863908936
+        },
+        {
+          "id": "l20261128fc",
+          "date": "2026-11-28",
+          "text": "Scritta la specifica del pool per la Bussola",
+          "detail": "Quali dati servono per articolo, notizia, argomento e pool, chi li compila (script, AI, Andrea) e come ogni voto della Bussola v0.4 diventa un conto sul pool: https://claude.ai/artifact/73GEVnksm5S1qhyT5a2Pc4",
+          "files": [],
+          "source": "chat",
+          "created": 1795867133009
+        },
+        {
+          "id": "l20261128fd",
+          "date": "2026-11-28",
+          "text": "Costruito il pool fittizio, versione ideale e realistica",
+          "detail": "30 argomenti veri dall'albero di ottobre (compresi Terremoti, Alluvioni e maltempo, Inflazione e prezzi), 4.405 notizie e 80.557 articoli simulati su 12 mesi. Sul pool ideale i voti calcolati sono identici ai 390 voti attesi scritti prima. La versione realistica ha i difetti del test di ottobre. Tutto nella cartella pool-notizie/pool-fittizio, con gli script per rigenerarlo e calcolare i voti. Dal confronto: V2 si gonfia quando mancano dati, gli argomenti piccoli sono fragili agli errori di assegnazione, nessun criterio riconosce un argomento troppo generico.",
+          "files": [
+            "u20261128fa",
+            "u20261128fb"
+          ],
+          "source": "chat",
+          "created": 1795867133010
         }
       ],
       "tasks": [
@@ -951,8 +987,9 @@
           "priority": "alta",
           "due": "",
           "milestone": "",
-          "done": false,
-          "created": 1795865815300
+          "done": true,
+          "created": 1795865815300,
+          "doneAt": "2026-11-28"
         }
       ],
       "open": [
@@ -988,7 +1025,8 @@
         {
           "id": "o20261128pc",
           "text": "Il pool dei 12 mesi deve contare anche le fonti incomplete (ANSA, Corriere ecc.), sapendo che per loro vediamo solo una parte delle notizie?",
-          "done": false
+          "done": true,
+          "doneAt": "2026-11-28"
         },
         {
           "id": "o20261128pd",
@@ -1032,9 +1070,31 @@
           "id": "d20261128fa",
           "date": "2026-11-28",
           "text": "Cambio di approccio sul pool: non si ricostruiscono 12 mesi scavando nel passato. Per far partire subito Bussola e Fabbrica si crea un pool fittizio in due versioni (ideale e realistica, con difetti messi apposta), con argomenti veri presi dall'albero di ottobre e dati simulati segnati come tali. Dove la Bussola si \"lamenta\" si corregge la specifica del pool, che diventa il modello per il pool vero. Il pool vero lo costruisce nel frattempo la Vedetta, giorno per giorno"
+        },
+        {
+          "id": "d20261128fc",
+          "date": "2026-11-28",
+          "text": "Regole del pool fittizio: V4 conta la copertura in articoli; V1 conta al denominatore solo le fonti complete; circa 30 argomenti; fatti chiave proposti da Claude nel fittizio, approvati da Andrea nel pool vero. La prima versione la costruisce Claude in chat, poi modifiche e rigenerazioni le fa Claude Code"
         }
       ],
-      "files": []
+      "files": [
+        {
+          "id": "u20261128fa",
+          "name": "pool-fittizio-LEGGIMI.md",
+          "size": 2446,
+          "type": "text/markdown",
+          "path": "uploads/f2/u20261128fa-pool-fittizio-LEGGIMI.md",
+          "added": "2026-11-28T11:58:53.000Z"
+        },
+        {
+          "id": "u20261128fb",
+          "name": "confronto-ideale-realistico.csv",
+          "size": 2828,
+          "type": "text/csv",
+          "path": "uploads/f2/u20261128fb-confronto-ideale-realistico.csv",
+          "added": "2026-11-28T11:58:53.000Z"
+        }
+      ]
     },
     {
       "id": "f3",
