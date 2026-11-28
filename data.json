@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-28T11:58:53.000Z",
+  "updatedAt": "2026-11-28T13:15:25.000Z",
   "boardUrl": "https://claude.ai/artifact/2jvBgFw9sdqPfvrkvmT5s3",
   "launched": false,
   "areas": [
@@ -458,6 +458,26 @@
           "files": [],
           "source": "chat",
           "created": 1795196175022
+        },
+        {
+          "id": "l20261128ba",
+          "date": "2026-11-28",
+          "text": "Prima prova della Bussola v0.4 sul pool fittizio",
+          "detail": "Fatta da Claude Code: 6 obiettivi su pool ideale e realistico. Classifiche sensate e bloccanti corretti, ma 12 lamentele: perle che si mangiano gli argomenti palestra, certezza uguale per tutti, pareggi che mettono le classifiche fuori ordine, robustezza che misurava l'obiettivo invece dell'argomento, B5 solo con due obiettivi, soglia di B4, sotto-argomenti.",
+          "files": [],
+          "source": "chat",
+          "created": 1795871725971
+        },
+        {
+          "id": "l20261128bb",
+          "date": "2026-11-28",
+          "text": "Bussola v0.5 provata sul pool fittizio v0.2",
+          "detail": "Applicate le correzioni della prima prova. Sul pool ideale scelte sensate e classifiche stabili (0-5 argomenti instabili su 23). Sul realistico la scelta resta la stessa in 3 obiettivi su 5: con Bilanciato cambia per due decimi (pareggio di fatto), con Di spessore la Bussola sceglie Terremoti ma lo segna 'da verificare' perché manca il 30% dei link alla fonte primaria. Documento della Bussola portato alla v0.5; regole operative in pool-notizie/bussola/REGOLE-BUSSOLA-v0.5.md.",
+          "files": [
+            "u20261128bc"
+          ],
+          "source": "chat",
+          "created": 1795871725972
         }
       ],
       "tasks": [
@@ -510,17 +530,20 @@
         {
           "id": "o20261128ba",
           "text": "V2 (valore aggiunto) si gonfia quando nel pool mancano dati, come i link alla fonte primaria: contarlo solo dove il dato c'è?",
-          "done": false
+          "done": true,
+          "doneAt": "2026-11-28"
         },
         {
           "id": "o20261128bb",
           "text": "Serve una regola che riconosca gli argomenti troppo generici da dividere: oggi nessun criterio se ne accorge",
-          "done": false
+          "done": true,
+          "doneAt": "2026-11-28"
         },
         {
           "id": "o20261128bc",
           "text": "Argomenti piccoli fragili agli errori di assegnazione delle notizie (fino a 8 voti cambiati su 13): soglia minima di notizie o certezza più bassa?",
-          "done": false
+          "done": true,
+          "doneAt": "2026-11-28"
         }
       ],
       "decisions": [
@@ -613,6 +636,16 @@
           "id": "d20261120h",
           "date": "2026-11-20",
           "text": "Per ogni stazione della Fabbrica ci sono due file: il documento di brainstorming (per Andrea) e un file di istruzioni separato per l'agente, scritto da Claude"
+        },
+        {
+          "id": "d20261128ba",
+          "date": "2026-11-28",
+          "text": "Niente perle, niente argomenti palestra e niente obiettivo Facili: la Bussola si prova come se l'app fosse vera (l'app non serve a breve). Obiettivo predefinito: Bilanciato"
+        },
+        {
+          "id": "d20261128bb",
+          "date": "2026-11-28",
+          "text": "Bussola v0.5: bloccanti con tutti gli obiettivi (B4 = meno di 12 notizie l'anno); certezza per argomento in base ai dati presenti e alle fonti incomplete; pareggi solo a F uguale; robustezza variando pesi (±20%) e voti meno sicuri (±1); sotto-argomenti fuori dalla classifica principale; se i candidati sono meno di 3, il migliore viene scelto e segnato 'da verificare'"
         }
       ],
       "files": [
@@ -639,6 +672,14 @@
           "type": "text/markdown",
           "path": "uploads/f1/u20261120a-bussola-agente.md",
           "added": "2026-11-20T17:36:15.000Z"
+        },
+        {
+          "id": "u20261128bc",
+          "name": "riepilogo-bussola-v05.md",
+          "size": 8796,
+          "type": "text/markdown",
+          "path": "uploads/f1/u20261128bc-riepilogo-bussola-v05.md",
+          "added": "2026-11-28T13:15:25.000Z"
         }
       ],
       "doneKind": "paused"
@@ -928,6 +969,15 @@
           ],
           "source": "chat",
           "created": 1795867133010
+        },
+        {
+          "id": "l20261128fe",
+          "date": "2026-11-28",
+          "text": "Pool fittizio v0.2 e requisiti per il pool vero",
+          "detail": "Nel pool fittizio: link_letto negli articoli, a_tempo per i sotto-argomenti, B4 e V4 aggiornati; il controllo sui 390 voti attesi resta OK. Aggiunti alla specifica i requisiti per il pool vero, cioè le indicazioni per la Vedetta: link controllati e giudizi dell'AI in almeno l'80% dei casi, argomenti con un tema solo, sotto-argomenti con genitore e a_tempo, fonti incomplete segnate, errori di assegnazione sotto il 5%, almeno 8 settimane di raccolta.",
+          "files": [],
+          "source": "chat",
+          "created": 1795871725973
         }
       ],
       "tasks": [
@@ -1339,6 +1389,11 @@
           "id": "d20261128fb",
           "date": "2026-11-28",
           "text": "Come lavora la Vedetta: raccoglie ogni giorno titoli e anteprime dalle fonti scelte (script, anche su GitHub senza il Mac acceso); lavora a fondo (lettura, schedatura) solo sulle notizie riprese da almeno 2 fonti; per gli argomenti vivi fa una ricerca all'indietro sugli articoli passati, così il pool tiene solo argomenti rilevanti. Testo completo solo quando serve. Il lavoro del test di ottobre (albero dei 140 argomenti, script, controllo delle fonti) è la base di partenza"
+        },
+        {
+          "id": "d20261128fc",
+          "date": "2026-11-28",
+          "text": "La Vedetta deve rispettare i requisiti per il pool vero scritti nella specifica del pool (sezione 'Requisiti per il pool vero'): in particolare controllare che ogni argomento abbia un tema solo, perché la Bussola non riconosce gli argomenti troppo generici"
         }
       ],
       "files": []
