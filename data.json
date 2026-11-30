@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T19:50:28.000Z",
+  "updatedAt": "2026-11-30T20:38:47.000Z",
   "boardUrl": "https://claude.ai/artifact/2jvBgFw9sdqPfvrkvmT5s3",
   "launched": false,
   "areas": [
@@ -70,11 +70,11 @@
         },
         {
           "id": "m20261119f",
-          "name": "Selezione notizie v1"
+          "name": "Timoniere v1"
         },
         {
           "id": "m20261119b",
-          "name": "Lente v1 e raccolta informazioni"
+          "name": "Lente v1 e Lavandaio v1"
         },
         {
           "id": "m20261119i",
@@ -112,6 +112,7 @@
       "order": [
         "g:gmwmgm9995kh",
         "g:g20261128a",
+        "g:g20261130r",
         "g:g20261119a",
         "g:g-pro",
         "a:f6"
@@ -182,7 +183,12 @@
     {
       "id": "g20261128a",
       "area": "content",
-      "name": "Ufficio notizie"
+      "name": "Ufficio raccolta informazioni"
+    },
+    {
+      "id": "g20261130r",
+      "area": "content",
+      "name": "Redazione"
     }
   ],
   "activities": [
@@ -429,6 +435,11 @@
           "id": "d20261128vb",
           "date": "2026-11-28",
           "text": "La raccolta quotidiana della Vedetta (solo parte robot: titoli, link, date, anteprime pubbliche) parte dal 29/11 alle 7 circa"
+        },
+        {
+          "id": "d20261130v",
+          "date": "2026-11-30",
+          "text": "Compito della Vedetta: portare al pool più informazioni possibili, ma solo vere, rilevanti e fresche (come un pescivendolo), senza riempitivi né caos. Dividere in argomenti non è più compito suo: passa al Bibliotecario. La raccolta resta un lavoro da script, senza crediti Claude"
         }
       ],
       "files": [
@@ -446,7 +457,7 @@
       "id": "f1",
       "area": "content",
       "group": "g20261128a",
-      "name": "Bussola (scelta degli argomenti)",
+      "name": "Bussola (voti agli argomenti)",
       "owner": "Andrea",
       "hint": "Serbatoio degli argomenti + grading; ora obiettivo Facili",
       "until": "",
@@ -720,6 +731,11 @@
           "id": "d20261128bb",
           "date": "2026-11-28",
           "text": "Bussola v0.5: bloccanti con tutti gli obiettivi (B4 = meno di 12 notizie l'anno); certezza per argomento in base ai dati presenti e alle fonti incomplete; pareggi solo a F uguale; robustezza variando pesi (±20%) e voti meno sicuri (±1); sotto-argomenti fuori dalla classifica principale; se i candidati sono meno di 3, il migliore viene scelto e segnato 'da verificare'"
+        },
+        {
+          "id": "d20261130c",
+          "date": "2026-11-30",
+          "text": "La Bussola dà solo i voti agli argomenti del pool, con i suoi criteri; non sceglie su cosa scrivere"
         }
       ],
       "files": [
@@ -769,7 +785,7 @@
     {
       "id": "x20261119a",
       "area": "content",
-      "group": "g20261128a",
+      "group": "g20261130r",
       "name": "Selezione notizie",
       "owner": "Ibrido",
       "hint": "Ogni giorno decide quali notizie degli argomenti scelti diventano articolo (scaletta): perimetro, soglia, rilevanza, storie già aperte",
@@ -788,7 +804,13 @@
         }
       ],
       "tasks": [],
-      "open": [],
+      "open": [
+        {
+          "id": "o20261130s",
+          "text": "Selezione notizie: con il Timoniere serve ancora o il suo lavoro passa a lui?",
+          "done": false
+        }
+      ],
       "decisions": [],
       "files": []
     },
@@ -796,7 +818,7 @@
       "id": "x20261119b",
       "area": "content",
       "group": "g20261128a",
-      "name": "Lente (valutazione delle fonti)",
+      "name": "Lente (voto ai materiali delle fonti)",
       "owner": "Ibrido",
       "hint": "Valuta la qualità delle fonti e dei materiali; i suoi giudizi li usa la Raccolta informazioni della Fabbrica",
       "until": "",
@@ -805,14 +827,20 @@
       "log": [],
       "tasks": [],
       "open": [],
-      "decisions": [],
+      "decisions": [
+        {
+          "id": "d20261130l",
+          "date": "2026-11-30",
+          "text": "La Lente dà un voto a ogni materiale sotto l'argomento scelto (articoli, servizi, interviste, report): qualità, veridicità, imparzialità, confronto con le fonti ufficiali; trascrive interviste e servizi. Così la Fabbrica sa esattamente cosa ha davanti. Dettagli da definire"
+        }
+      ],
       "files": []
     },
     {
       "id": "x20261128a",
       "area": "content",
       "group": "g20261119a",
-      "name": "Raccolta informazioni",
+      "name": "Lavandaio (pulizia delle informazioni)",
       "owner": "Ibrido",
       "hint": "Raccoglie i materiali per le notizie della scaletta, usando i giudizi della Lente",
       "until": "",
@@ -821,7 +849,13 @@
       "log": [],
       "tasks": [],
       "open": [],
-      "decisions": [],
+      "decisions": [
+        {
+          "id": "d20261130w",
+          "date": "2026-11-30",
+          "text": "Raccolta informazioni diventa il Lavandaio: riceve dal Timoniere il materiale già valutato e lo pulisce (non lo screma), ricavandone un testo lungo e pulito da cui parte la scrittura"
+        }
+      ],
       "files": []
     },
     {
@@ -843,7 +877,7 @@
     {
       "id": "f5",
       "area": "content",
-      "group": "g20261119a",
+      "group": "g20261130r",
       "name": "Controllo di sufficienza ed etichette",
       "owner": "Agente",
       "hint": "I materiali bastano per scrivere? Etichette di affidabilità con il motivo",
@@ -891,7 +925,7 @@
     {
       "id": "c1",
       "area": "content",
-      "group": "g20261119a",
+      "group": "g20261130r",
       "name": "Revisione",
       "owner": "Ibrido",
       "hint": "Controllo dell'articolo prima della pubblicazione (sistema separato dalla Lente, nome da definire)",
@@ -939,7 +973,7 @@
     {
       "id": "x20261119g",
       "area": "content",
-      "group": "g20261119a",
+      "group": "g20261130r",
       "name": "Dopo la pubblicazione",
       "owner": "Ibrido",
       "hint": "Correzioni, aggiornamento delle storie che continuano, dati di lettura che tornano alla Bussola",
@@ -955,7 +989,7 @@
     {
       "id": "x20261120a",
       "area": "content",
-      "group": "g20261119a",
+      "group": "g20261130r",
       "name": "Caporedattore (controllo d'insieme)",
       "owner": "Ibrido",
       "hint": "Agente sopra la Fabbrica: controlla il mix dei contenuti, trova buchi e superficialità, corregge la rotta",
@@ -1330,9 +1364,28 @@
           ],
           "source": "chat",
           "created": 1795898096002
+        },
+        {
+          "id": "l20261130s",
+          "date": "2026-11-30",
+          "text": "Chiusa la sala di controllo dell'ufficio digitale, unita su main",
+          "detail": "Ufficio 3D isometrico al centro a tutto schermo, pannelli scuri ai lati (agenti per stanza, flusso delle attività in tempo reale, scrivania), pianta nuova con ingresso e corridoio, luce da diorama, arredi e isolato, omini riconoscibili con il fumetto del compito, fogli dal basso sul telefono. Restano fuori il pulsante Avvia e le viste dei prodotti (classifica, raccolta).",
+          "files": [],
+          "source": "chat",
+          "created": 1796071127871
         }
       ],
-      "tasks": [],
+      "tasks": [
+        {
+          "id": "t20261130u",
+          "text": "Aggiornare l'ufficio digitale con la nuova struttura: tre uffici e ruoli nuovi (Bibliotecario, Timoniere, Lavandaio)",
+          "priority": "alta",
+          "due": "",
+          "milestone": "",
+          "done": false,
+          "created": 1796071127871
+        }
+      ],
       "open": [
         {
           "id": "o20261128uc",
@@ -1566,6 +1619,50 @@
       "open": [],
       "decisions": [],
       "files": []
+    },
+    {
+      "id": "x20261130b",
+      "area": "content",
+      "group": "g20261128a",
+      "name": "Bibliotecario",
+      "owner": "Ibrido",
+      "hint": "Mette ordine nel pool: divide le notizie in argomenti, con l'ok di Andrea",
+      "until": "",
+      "status": "todo",
+      "note": "",
+      "log": [],
+      "tasks": [],
+      "open": [],
+      "decisions": [
+        {
+          "id": "d20261130b",
+          "date": "2026-11-30",
+          "text": "Il Bibliotecario è un ruolo a sé: un'AI che guarda il pool e lo divide in argomenti, chiedendo conferma ad Andrea (\"questi articoli vanno sotto questo argomento?\"). Ibrido"
+        }
+      ],
+      "files": []
+    },
+    {
+      "id": "x20261130t",
+      "area": "content",
+      "group": "g20261130r",
+      "name": "Timoniere",
+      "owner": "Ibrido",
+      "hint": "Decide su quale argomento scrivere e manda il materiale alla Fabbrica",
+      "until": "",
+      "status": "todo",
+      "note": "",
+      "log": [],
+      "tasks": [],
+      "open": [],
+      "decisions": [
+        {
+          "id": "d20261130t",
+          "date": "2026-11-30",
+          "text": "Il Timoniere sta in Redazione: sulla base di quello che consegna l'Ufficio raccolta informazioni decide su quale argomento scrivere, prende dal pool tutto il materiale che c'è sotto (con i voti) e lo manda alla Fabbrica"
+        }
+      ],
+      "files": []
     }
   ],
   "log": [
@@ -1577,9 +1674,29 @@
       "files": [],
       "source": "chat",
       "created": 1795038767107
+    },
+    {
+      "id": "l20261130o",
+      "date": "2026-11-30",
+      "text": "Rifatto l'organigramma dell'ufficio: tre uffici (Raccolta informazioni, Redazione, Fabbrica)",
+      "detail": "Definiti: Ufficio raccolta informazioni (Vedetta, Bibliotecario, Bussola, Lente), il Timoniere in Redazione e il Lavandaio in Fabbrica. Il resto della Fabbrica e i controlli della Redazione sono delineati ma da decidere. Documento: https://claude.ai/artifact/9oUApqgEUSuZ558RfKzjpR",
+      "files": [
+        "u20261130o"
+      ],
+      "source": "chat",
+      "created": 1796071127871
     }
   ],
-  "files": [],
+  "files": [
+    {
+      "id": "u20261130o",
+      "name": "organigramma-ufficio.md",
+      "size": 3569,
+      "type": "text/markdown",
+      "path": "uploads/comune/u20261130o-organigramma-ufficio.md",
+      "added": "2026-11-30T20:38:47.000Z"
+    }
+  ],
   "tasks": [
     {
       "id": "t20261128ca",
@@ -1596,11 +1713,18 @@
       "priority": "alta",
       "due": "",
       "milestone": "m20261128b",
-      "done": false,
-      "created": 1796068228995
+      "done": true,
+      "created": 1796068228995,
+      "doneAt": "2026-11-30"
     }
   ],
-  "open": [],
+  "open": [
+    {
+      "id": "o20261130r",
+      "text": "Definire il resto dell'organigramma: passaggi della Fabbrica dopo il Lavandaio e confini tra i controlli della Redazione (briefing, ruoli che forse mancano)",
+      "done": false
+    }
+  ],
   "ideas": [
     {
       "id": "imwuto75t9yi",
@@ -1665,14 +1789,14 @@
       "text": "Copertura: restiamo sull'Italia, ma entrano anche i grandi fatti del mondo che vale la pena raccontare (Stati Uniti, Russia, Unione europea, grandi aziende come Nvidia), anche senza aggancio italiano"
     },
     {
-      "id": "d20261128u",
-      "date": "2026-11-28",
-      "text": "Nasce l'Ufficio notizie (decide cosa raccontare): Vedetta, Bussola, Selezione notizie, Lente. La Fabbrica (produce gli articoli) parte dalla scaletta della Selezione; al posto della Lente c'è Raccolta informazioni, che usa i giudizi della Lente. Vedetta e Selezione restano ruoli distinti; il segnale delle notizie lampo lo dà la Vedetta"
-    },
-    {
       "id": "d20261128ca",
       "date": "2026-11-28",
       "text": "Prima si collaudano le stazioni una per una, poi si fa girare la Fabbrica intera"
+    },
+    {
+      "id": "d20261130a",
+      "date": "2026-11-30",
+      "text": "L'ufficio ha tre uffici: Ufficio raccolta informazioni (Vedetta, Bibliotecario, Bussola, Lente: consegna un pool ordinato con i voti ad argomenti e materiali), Redazione (Timoniere, che decide su cosa scrivere, più i ruoli di controllo: Caporedattore, Controllo di sufficienza ed etichette, Revisione, Dopo la pubblicazione) e Fabbrica (dal Lavandaio alla Pubblicazione). Niente Ufficio verifiche separato e niente ufficio dell'app. Fonti e Motore AI sono strumenti comuni, non ruoli"
     }
   ],
   "archive": [
@@ -1915,6 +2039,18 @@
       },
       "archivedAt": "2026-11-28T11:34:14.000Z",
       "reason": "deleted"
+    },
+    {
+      "id": "z20261130a",
+      "kind": "decisions",
+      "from": "",
+      "item": {
+        "id": "d20261128u",
+        "date": "2026-11-28",
+        "text": "Nasce l'Ufficio notizie (decide cosa raccontare): Vedetta, Bussola, Selezione notizie, Lente. La Fabbrica (produce gli articoli) parte dalla scaletta della Selezione; al posto della Lente c'è Raccolta informazioni, che usa i giudizi della Lente. Vedetta e Selezione restano ruoli distinti; il segnale delle notizie lampo lo dà la Vedetta"
+      },
+      "archivedAt": "2026-11-30T20:38:47.000Z",
+      "reason": "superseded"
     }
   ]
 }
