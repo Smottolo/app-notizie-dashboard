@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-28T20:35:35.000Z",
+  "updatedAt": "2026-11-30T19:50:28.000Z",
   "boardUrl": "https://claude.ai/artifact/2jvBgFw9sdqPfvrkvmT5s3",
   "launched": false,
   "areas": [
@@ -53,8 +53,8 @@
       "progress": 2,
       "milestones": [
         {
-          "id": "m20261119a",
-          "name": "Argomenti palestra scelti"
+          "id": "m20261119c",
+          "name": "Bussola v0.5 collaudata (pool fittizio)"
         },
         {
           "id": "m20261128a",
@@ -77,16 +77,8 @@
           "name": "Lente v1 e raccolta informazioni"
         },
         {
-          "id": "m20261119g",
-          "name": "Contesto e retroscena v1"
-        },
-        {
-          "id": "m20261119h",
-          "name": "Controllo di sufficienza ed etichette v1"
-        },
-        {
           "id": "m20261119i",
-          "name": "Dossier v1"
+          "name": "Dossier v1 (contesto, sufficienza, etichette)"
         },
         {
           "id": "m-con-1",
@@ -102,15 +94,11 @@
         },
         {
           "id": "m-con-3",
-          "name": "Articoli palestra convincenti"
-        },
-        {
-          "id": "m20261119k",
-          "name": "Impaginazione v1"
+          "name": "Articoli convincenti"
         },
         {
           "id": "m20261119l",
-          "name": "Pubblicazione v1: primo articolo nell'app di prova"
+          "name": "Pubblicazione v1: primo articolo impaginato nell'app di prova"
         },
         {
           "id": "m-con-4",
@@ -119,14 +107,6 @@
         {
           "id": "m20261119m",
           "name": "Dopo la pubblicazione v1: correzioni e dati di lettura alla Bussola"
-        },
-        {
-          "id": "m20261119c",
-          "name": "Bussola collaudata"
-        },
-        {
-          "id": "m20261119d",
-          "name": "Argomenti Fase 1 scelti"
         }
       ],
       "order": [
@@ -391,7 +371,7 @@
       "hint": "Agente quotidiano fuori dalla catena: alimenta il pool ogni giorno e segnala le notizie lampo",
       "until": "",
       "status": "doing",
-      "note": "DOCUMENTI DI RIFERIMENTO\n- Cosa deve produrre la Vedetta: 'specifica-pool-v02.md' qui sotto (in particolare la sezione 4, requisiti di qualità). Stesso file nel progetto: agenti/specifica-pool.md\n- Lista delle fonti: https://claude.ai/artifact/ELuFAUJMp6YXsPWo81oKw5\n- Istruzioni operative della Vedetta: da scrivere.\nDal 28/11 sta nell'Ufficio notizie. Ruolo distinto dalla Selezione notizie: la Vedetta raccoglie e raggruppa, la Selezione decide. Il segnale delle notizie lampo lo dà la Vedetta.",
+      "note": "DOCUMENTI DI RIFERIMENTO\n- Cosa deve produrre la Vedetta: 'specifica-pool-v02.md' qui sotto (in particolare la sezione 4, requisiti di qualità). Stesso file nel progetto: agenti/specifica-pool.md\n- Lista delle fonti: https://claude.ai/artifact/ELuFAUJMp6YXsPWo81oKw5\n- Istruzioni operative della Vedetta: da scrivere.\nDal 28/11 sta nell'Ufficio notizie. Ruolo distinto dalla Selezione notizie: la Vedetta raccoglie e raggruppa, la Selezione decide. Il segnale delle notizie lampo lo dà la Vedetta.\n\nDA DEFINIRE (spostato da Fonti il 30/11)\n- Trovare un metodo efficace per assegnare le notizie agli argomenti: forse un agente apposta, come quello della Selezione notizie, che legga i titoli e scelga l'argomento (deve funzionare anche sui 12 mesi, con centinaia di migliaia di notizie)",
       "log": [],
       "tasks": [
         {
@@ -795,7 +775,7 @@
       "hint": "Ogni giorno decide quali notizie degli argomenti scelti diventano articolo (scaletta): perimetro, soglia, rilevanza, storie già aperte",
       "until": "",
       "status": "todo",
-      "note": "Documento di brainstorming: https://claude.ai/artifact/YEDWA1tWHnzq2XVaJWndct",
+      "note": "Documento di brainstorming: https://claude.ai/artifact/YEDWA1tWHnzq2XVaJWndct\n\nDA DEFINIRE NELLA v1\n- Regole di tempestività della singola notizia: quando trattarla subito e quando scartarla perché superata",
       "log": [
         {
           "id": "l20261128sa",
@@ -808,13 +788,7 @@
         }
       ],
       "tasks": [],
-      "open": [
-        {
-          "id": "o20261120a",
-          "text": "Regole di tempestività della singola notizia: quando trattarla subito e quando scartarla perché superata",
-          "done": false
-        }
-      ],
+      "open": [],
       "decisions": [],
       "files": []
     },
@@ -1190,11 +1164,6 @@
           "doneAt": "2026-11-28"
         },
         {
-          "id": "o20261128pa",
-          "text": "Trovare un metodo efficace per assegnare le notizie agli argomenti: forse un agente apposta, come quello della Selezione notizie, che legga i titoli e scelga l'argomento (deve funzionare anche sui 12 mesi, con centinaia di migliaia di notizie)",
-          "done": false
-        },
-        {
           "id": "o20261128pb",
           "text": "Cominciare subito a raccogliere ogni giorno i titoli dagli RSS di tutte le fonti, così i mesi futuri sono completi anche per le fonti senza archivio?",
           "done": true,
@@ -1320,7 +1289,7 @@
       "hint": "Il sito-ufficio dove lavorano e si vedono gli agenti: stanze, omini, centralino (Vercel + Supabase + GitHub Actions)",
       "until": "",
       "status": "doing",
-      "note": "Brief v0 (architettura e messa in opera): https://claude.ai/artifact/YNMZc8XqSASqpkWnPx4sC9\nNota di partenza nel progetto: claude/ufficio-digitale-v0.md\nBrief grafica 3D e brief primi agenti: nei file qui sotto (anche nel progetto, cartella claude/).\nRepo privato: app-notizie-ufficio. Si costruisce con Claude in VS Code; le chat su Claude preparano i brief, per non sprecare crediti in VS Code.",
+      "note": "Brief v0 (architettura e messa in opera): https://claude.ai/artifact/YNMZc8XqSASqpkWnPx4sC9\nNota di partenza nel progetto: claude/ufficio-digitale-v0.md\nBrief grafica 3D e brief primi agenti: nei file qui sotto (anche nel progetto, cartella claude/).\nRepo privato: app-notizie-ufficio. Si costruisce con Claude in VS Code; le chat su Claude preparano i brief, per non sprecare crediti in VS Code.\n\nPER PIÙ AVANTI\n- Agenti collegati a catena: ogni stazione, finito il suo lavoro, avvia la successiva (non solo a orario o a mano)\n- Più articoli al giorno: come far lavorare la Fabbrica su molte notizie insieme",
       "log": [
         {
           "id": "l20261128ua",
@@ -1366,18 +1335,13 @@
       "tasks": [],
       "open": [
         {
-          "id": "o20261128ua",
-          "text": "Agenti collegati a catena: ogni stazione, finito il suo lavoro, avvia la successiva (non solo a orario o a mano)",
-          "done": false
-        },
-        {
-          "id": "o20261128ub",
-          "text": "Più articoli al giorno: come far lavorare la Fabbrica su molte notizie insieme",
-          "done": false
-        },
-        {
           "id": "o20261128uc",
           "text": "Chiarire cosa intendeva Andrea per collegare gli omini agli agenti veri, prima di eseguire il brief dei primi agenti",
+          "done": false
+        },
+        {
+          "id": "o20261130a",
+          "text": "Pulsante Avvia nell'ufficio: serve lanciare gli agenti dal sito o per ora basta GitHub → Actions?",
           "done": false
         }
       ],
@@ -1436,7 +1400,7 @@
       "hint": "Chiudere prima del lancio",
       "until": "m-launch",
       "status": "todo",
-      "note": "",
+      "note": "DA DECIDERE PRIMA DEL LANCIO\n- Fonti con licenza, accordi con editori e parere legale: da valutare prima del lancio pubblico",
       "log": [],
       "tasks": [],
       "open": [],
@@ -1625,20 +1589,18 @@
       "milestone": "",
       "done": false,
       "created": 1795898096002
-    }
-  ],
-  "open": [
-    {
-      "id": "o1",
-      "text": "Fonti con licenza, accordi con editori e parere legale: da valutare prima del lancio pubblico",
-      "done": false
     },
     {
-      "id": "o20261128ca",
-      "text": "Coordinare i 4 agenti dell'Ufficio notizie (Vedetta, Bussola, Selezione, Lente) e definire come collaborano tra loro gli agenti",
-      "done": false
+      "id": "t20261130a",
+      "text": "Mettere ordine ai ruoli degli agenti: cosa fa ognuno, cosa riceve e cosa consegna, come collaborano (Ufficio notizie, Fabbrica, Caporedazione)",
+      "priority": "alta",
+      "due": "",
+      "milestone": "m20261128b",
+      "done": false,
+      "created": 1796068228995
     }
   ],
+  "open": [],
   "ideas": [
     {
       "id": "imwuto75t9yi",
