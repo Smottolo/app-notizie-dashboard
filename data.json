@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T20:38:47.000Z",
+  "updatedAt": "2026-12-01T15:33:12.653Z",
   "boardUrl": "https://claude.ai/artifact/2jvBgFw9sdqPfvrkvmT5s3",
   "launched": false,
   "areas": [
@@ -65,6 +65,10 @@
           "name": "Primi agenti collegati all'ufficio (Vedetta e Bussola)"
         },
         {
+          "id": "m20261201a",
+          "name": "Palestra calcio: lista fonti di Andrea e Vedetta accesa"
+        },
+        {
           "id": "m20261119e",
           "name": "Bussola v1: nuove domande, argomenti presi dalle fonti"
         },
@@ -86,7 +90,7 @@
         },
         {
           "id": "m-con-2",
-          "name": "Primo articolo"
+          "name": "Primo articolo (palestra calcio)"
         },
         {
           "id": "m20261119j",
@@ -377,8 +381,29 @@
       "hint": "Agente quotidiano fuori dalla catena: alimenta il pool ogni giorno e segnala le notizie lampo",
       "until": "",
       "status": "doing",
-      "note": "DOCUMENTI DI RIFERIMENTO\n- Cosa deve produrre la Vedetta: 'specifica-pool-v02.md' qui sotto (in particolare la sezione 4, requisiti di qualità). Stesso file nel progetto: agenti/specifica-pool.md\n- Lista delle fonti: https://claude.ai/artifact/ELuFAUJMp6YXsPWo81oKw5\n- Istruzioni operative della Vedetta: da scrivere.\nDal 28/11 sta nell'Ufficio notizie. Ruolo distinto dalla Selezione notizie: la Vedetta raccoglie e raggruppa, la Selezione decide. Il segnale delle notizie lampo lo dà la Vedetta.\n\nDA DEFINIRE (spostato da Fonti il 30/11)\n- Trovare un metodo efficace per assegnare le notizie agli argomenti: forse un agente apposta, come quello della Selezione notizie, che legga i titoli e scelga l'argomento (deve funzionare anche sui 12 mesi, con centinaia di migliaia di notizie)",
-      "log": [],
+      "note": "DOCUMENTI DI RIFERIMENTO\n- Istruzioni della Vedetta (v0.3, 1/12): 'vedetta-agente-v03.md' qui sotto. Stesso file nel progetto: agenti/vedetta-agente.md\n- Formato del pool: 'specifica-pool-v02.md' qui sotto (agenti/specifica-pool.md)\n- Brainstorming (superato dove dice altro): https://claude.ai/artifact/7AfDKDRjtDKX5aD8Wvs4xJ\n- Brief di costruzione per VS Code: claude/brief-vedetta-costruzione.md (scritto sulla v0.2: da adeguare)\n- La lista delle fonti la fa Andrea, divisa per sezioni; si parte dal calcio. Il vecchio foglio delle 83 fonti resta nel cassetto: https://claude.ai/artifact/ELuFAUJMp6YXsPWo81oKw5",
+      "log": [
+        {
+          "id": "l20261201va",
+          "date": "2026-12-01",
+          "text": "Chiuso il brainstorming della Vedetta e scritte le prime istruzioni (v0.2) con il brief per costruirla; iniziata la costruzione con Claude in VS Code",
+          "detail": "Brainstorming: https://claude.ai/artifact/7AfDKDRjtDKX5aD8Wvs4xJ (copia nel progetto: agenti/vedetta-brainstorming.md). Costruzione sul ramo vedetta del repo dell'ufficio: pronta la libreria comune con cui gli agenti parlano all'ufficio.",
+          "files": [],
+          "source": "chat",
+          "created": 1796135592653
+        },
+        {
+          "id": "l20261201vb",
+          "date": "2026-12-01",
+          "text": "Rifatte le istruzioni della Vedetta (v0.3): legge solo la lista delle fonti di Andrea e mette tutto nel pool",
+          "detail": "Tolti filtro di verità e rilevanza, raggruppamento in notizie, lavoro a fondo, allarmi lampo, giro sentinella e fonti candidate. Restano solo gli scarti di pulizia (doppioni, già visti, troppo vecchi, pagine di servizio, pubblicità dichiarata). Giro ogni 2 ore dalle 7 alle 23 (provvisorio). Il brief di costruzione va adeguato prima del passo 2. Nel progetto: agenti/vedetta-agente.md",
+          "files": [
+            "u20261201va"
+          ],
+          "source": "chat",
+          "created": 1796135592653
+        }
+      ],
       "tasks": [
         {
           "id": "t20261128va",
@@ -386,8 +411,9 @@
           "priority": "alta",
           "due": "",
           "milestone": "",
-          "done": false,
-          "created": 1795865815301
+          "done": true,
+          "created": 1795865815301,
+          "doneAt": "2026-12-01"
         },
         {
           "id": "t20261128vb",
@@ -412,34 +438,19 @@
       "open": [],
       "decisions": [
         {
-          "id": "d20261120y",
-          "date": "2026-11-20",
-          "text": "Nasce la Vedetta (nome proposto): legge ogni giorno tutte le fonti, mette le notizie nel pool e segnala le notizie lampo (copertura improvvisa, impatto alto, margine stretto). All'inizio segnala ad Andrea e non pubblica da sola"
-        },
-        {
-          "id": "d20261128fb",
-          "date": "2026-11-28",
-          "text": "Come lavora la Vedetta: raccoglie ogni giorno titoli e anteprime dalle fonti scelte (script, anche su GitHub senza il Mac acceso); lavora a fondo (lettura, schedatura) solo sulle notizie riprese da almeno 2 fonti; per gli argomenti vivi fa una ricerca all'indietro sugli articoli passati, così il pool tiene solo argomenti rilevanti. Testo completo solo quando serve. Il lavoro del test di ottobre (albero dei 140 argomenti, script, controllo delle fonti) è la base di partenza"
-        },
-        {
-          "id": "d20261128fc",
-          "date": "2026-11-28",
-          "text": "La Vedetta deve rispettare i requisiti per il pool vero scritti nella specifica del pool (sezione 'Requisiti per il pool vero'): in particolare controllare che ogni argomento abbia un tema solo, perché la Bussola non riconosce gli argomenti troppo generici"
-        },
-        {
           "id": "d20261128va",
           "date": "2026-11-28",
           "text": "Niente agente archivista separato: la ricerca sul passato delle notizie resta nella stazione Contesto e retroscena"
         },
         {
-          "id": "d20261128vb",
-          "date": "2026-11-28",
-          "text": "La raccolta quotidiana della Vedetta (solo parte robot: titoli, link, date, anteprime pubbliche) parte dal 29/11 alle 7 circa"
+          "id": "d20261201va",
+          "date": "2026-12-01",
+          "text": "Niente ricerca all'indietro: l'app non parte prima di 8 settimane, quindi il passato si crea con la raccolta di ogni giorno"
         },
         {
-          "id": "d20261130v",
-          "date": "2026-11-30",
-          "text": "Compito della Vedetta: portare al pool più informazioni possibili, ma solo vere, rilevanti e fresche (come un pescivendolo), senza riempitivi né caos. Dividere in argomenti non è più compito suo: passa al Bibliotecario. La raccolta resta un lavoro da script, senza crediti Claude"
+          "id": "d20261201vb",
+          "date": "2026-12-01",
+          "text": "Compito della Vedetta: guardare cosa pubblicano le fonti della lista di Andrea e metterlo nel pool. Scarta solo doppioni, cose già viste o troppo vecchie, pagine di servizio e pubblicità dichiarata. Non giudica verità o rilevanza, non raggruppa in notizie, non divide in argomenti, non dà allarmi: il pool passa al Bibliotecario. Lavoro da script, senza crediti Claude"
         }
       ],
       "files": [
@@ -450,6 +461,14 @@
           "type": "text/markdown",
           "path": "uploads/x20261120v/u20261128va-specifica-pool-v02.md",
           "added": "2026-11-28T13:43:25.000Z"
+        },
+        {
+          "id": "u20261201va",
+          "name": "vedetta-agente-v03.md",
+          "size": 9360,
+          "type": "text/markdown",
+          "path": "uploads/x20261120v/u20261201va-vedetta-agente-v03.md",
+          "added": "2026-12-01T15:33:12.653Z"
         }
       ]
     },
@@ -1423,6 +1442,11 @@
           "id": "d20261128ue",
           "date": "2026-11-28",
           "text": "Il codice lo scrive Claude in VS Code; le chat su Claude preparano brief chiari, per consumare meno crediti in VS Code"
+        },
+        {
+          "id": "d20261201ua",
+          "date": "2026-12-01",
+          "text": "L'ufficio funziona come una squadra di colleghi (sul modello di Grok Bot): ogni agente ha il suo ruolo (di Andrea, suo o ibrido), Andrea può chattare con tutti e vedere cosa fanno, cosa producono e con chi si scrivono; una lavagna generale mostra i passaggi di lavoro tra agenti"
         }
       ],
       "files": [
@@ -1638,6 +1662,11 @@
           "id": "d20261130b",
           "date": "2026-11-30",
           "text": "Il Bibliotecario è un ruolo a sé: un'AI che guarda il pool e lo divide in argomenti, chiedendo conferma ad Andrea (\"questi articoli vanno sotto questo argomento?\"). Ibrido"
+        },
+        {
+          "id": "d20261201ba",
+          "date": "2026-12-01",
+          "text": "Riceve dalla Vedetta il pool grezzo e lo mette in ordine: raggruppa i contenuti nella stessa notizia e le notizie in argomenti"
         }
       ],
       "files": []
@@ -1716,6 +1745,15 @@
       "done": true,
       "created": 1796068228995,
       "doneAt": "2026-11-30"
+    },
+    {
+      "id": "t20261201a",
+      "text": "Fare la lista delle fonti di calcio (Andrea): siti, giornali, canali Telegram che pubblicano spesso",
+      "priority": "alta",
+      "due": "",
+      "milestone": "",
+      "done": false,
+      "created": 1796135592653
     }
   ],
   "open": [
@@ -1802,6 +1840,21 @@
       "id": "d20261201n",
       "date": "2026-12-01",
       "text": "Nomi: l'ufficio è il tutto; le sue parti (Raccolta informazioni, Redazione, Fabbrica) si chiamano dipartimenti"
+    },
+    {
+      "id": "d20261201ra",
+      "date": "2026-12-01",
+      "text": "Ogni ruolo ha due documenti: un brainstorming per capire come funziona e decidere, e le istruzioni per l'agente, scritte dopo, partendo dal brainstorming"
+    },
+    {
+      "id": "d20261201rb",
+      "date": "2026-12-01",
+      "text": "Si parte piccoli: il calcio fa da palestra per far funzionare la fabbrica (non decide di cosa parlerà il giornale). La macchina resta la stessa, cambia solo la lista delle fonti: la fa Andrea, divisa per sezioni (calcio, poi politica, Formula 1, spettacolo e cinema, guerre e conflitti, economia…)"
+    },
+    {
+      "id": "d20261201rc",
+      "date": "2026-12-01",
+      "text": "I ruoli si accendono un po' alla volta: ora solo quelli essenziali per fare bene un argomento; gli altri (per esempio il controllo della varietà degli argomenti e le parti sul bias politico) si accendono quando si aggiungono altri argomenti"
     }
   ],
   "archive": [
@@ -2055,6 +2108,66 @@
         "text": "Nasce l'Ufficio notizie (decide cosa raccontare): Vedetta, Bussola, Selezione notizie, Lente. La Fabbrica (produce gli articoli) parte dalla scaletta della Selezione; al posto della Lente c'è Raccolta informazioni, che usa i giudizi della Lente. Vedetta e Selezione restano ruoli distinti; il segnale delle notizie lampo lo dà la Vedetta"
       },
       "archivedAt": "2026-11-30T20:38:47.000Z",
+      "reason": "superseded"
+    },
+    {
+      "id": "z2026120120y",
+      "kind": "decisions",
+      "from": "x20261120v",
+      "item": {
+        "id": "d20261120y",
+        "date": "2026-11-20",
+        "text": "Nasce la Vedetta (nome proposto): legge ogni giorno tutte le fonti, mette le notizie nel pool e segnala le notizie lampo (copertura improvvisa, impatto alto, margine stretto). All'inizio segnala ad Andrea e non pubblica da sola"
+      },
+      "archivedAt": "2026-12-01T15:33:12.653Z",
+      "reason": "superseded"
+    },
+    {
+      "id": "z202612018fb",
+      "kind": "decisions",
+      "from": "x20261120v",
+      "item": {
+        "id": "d20261128fb",
+        "date": "2026-11-28",
+        "text": "Come lavora la Vedetta: raccoglie ogni giorno titoli e anteprime dalle fonti scelte (script, anche su GitHub senza il Mac acceso); lavora a fondo (lettura, schedatura) solo sulle notizie riprese da almeno 2 fonti; per gli argomenti vivi fa una ricerca all'indietro sugli articoli passati, così il pool tiene solo argomenti rilevanti. Testo completo solo quando serve. Il lavoro del test di ottobre (albero dei 140 argomenti, script, controllo delle fonti) è la base di partenza"
+      },
+      "archivedAt": "2026-12-01T15:33:12.653Z",
+      "reason": "superseded"
+    },
+    {
+      "id": "z202612018fc",
+      "kind": "decisions",
+      "from": "x20261120v",
+      "item": {
+        "id": "d20261128fc",
+        "date": "2026-11-28",
+        "text": "La Vedetta deve rispettare i requisiti per il pool vero scritti nella specifica del pool (sezione 'Requisiti per il pool vero'): in particolare controllare che ogni argomento abbia un tema solo, perché la Bussola non riconosce gli argomenti troppo generici"
+      },
+      "archivedAt": "2026-12-01T15:33:12.653Z",
+      "reason": "superseded"
+    },
+    {
+      "id": "z202612018vb",
+      "kind": "decisions",
+      "from": "x20261120v",
+      "item": {
+        "id": "d20261128vb",
+        "date": "2026-11-28",
+        "text": "La raccolta quotidiana della Vedetta (solo parte robot: titoli, link, date, anteprime pubbliche) parte dal 29/11 alle 7 circa"
+      },
+      "archivedAt": "2026-12-01T15:33:12.653Z",
+      "reason": "superseded"
+    },
+    {
+      "id": "z2026120130v",
+      "kind": "decisions",
+      "from": "x20261120v",
+      "item": {
+        "id": "d20261130v",
+        "date": "2026-11-30",
+        "text": "Compito della Vedetta: portare al pool più informazioni possibili, ma solo vere, rilevanti e fresche (come un pescivendolo), senza riempitivi né caos. Dividere in argomenti non è più compito suo: passa al Bibliotecario. La raccolta resta un lavoro da script, senza crediti Claude"
+      },
+      "archivedAt": "2026-12-01T15:33:12.653Z",
       "reason": "superseded"
     }
   ]
