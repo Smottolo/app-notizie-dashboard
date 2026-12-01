@@ -183,7 +183,7 @@
     {
       "id": "g20261128a",
       "area": "content",
-      "name": "Ufficio raccolta informazioni"
+      "name": "Dipartimento raccolta informazioni"
     },
     {
       "id": "g20261130r",
@@ -1378,7 +1378,7 @@
       "tasks": [
         {
           "id": "t20261130u",
-          "text": "Aggiornare l'ufficio digitale con la nuova struttura: tre uffici e ruoli nuovi (Bibliotecario, Timoniere, Lavandaio)",
+          "text": "Aggiornare l'ufficio digitale con la nuova struttura: tre dipartimenti e ruoli nuovi (Bibliotecario, Timoniere, Lavandaio)",
           "priority": "alta",
           "due": "",
           "milestone": "",
@@ -1659,7 +1659,7 @@
         {
           "id": "d20261130t",
           "date": "2026-11-30",
-          "text": "Il Timoniere sta in Redazione: sulla base di quello che consegna l'Ufficio raccolta informazioni decide su quale argomento scrivere, prende dal pool tutto il materiale che c'è sotto (con i voti) e lo manda alla Fabbrica"
+          "text": "Il Timoniere sta in Redazione: sulla base di quello che consegna il Dipartimento raccolta informazioni decide su quale argomento scrivere, prende dal pool tutto il materiale che c'è sotto (con i voti) e lo manda alla Fabbrica"
         }
       ],
       "files": []
@@ -1678,8 +1678,8 @@
     {
       "id": "l20261130o",
       "date": "2026-11-30",
-      "text": "Rifatto l'organigramma dell'ufficio: tre uffici (Raccolta informazioni, Redazione, Fabbrica)",
-      "detail": "Definiti: Ufficio raccolta informazioni (Vedetta, Bibliotecario, Bussola, Lente), il Timoniere in Redazione e il Lavandaio in Fabbrica. Il resto della Fabbrica e i controlli della Redazione sono delineati ma da decidere. Documento: https://claude.ai/artifact/9oUApqgEUSuZ558RfKzjpR",
+      "text": "Rifatto l'organigramma dell'ufficio: tre dipartimenti (Raccolta informazioni, Redazione, Fabbrica)",
+      "detail": "Definiti: Dipartimento raccolta informazioni (Vedetta, Bibliotecario, Bussola, Lente), il Timoniere in Redazione e il Lavandaio in Fabbrica. Il resto della Fabbrica e i controlli della Redazione sono delineati ma da decidere. Documento: https://claude.ai/artifact/9oUApqgEUSuZ558RfKzjpR",
       "files": [
         "u20261130o"
       ],
@@ -1691,7 +1691,7 @@
     {
       "id": "u20261130o",
       "name": "organigramma-ufficio.md",
-      "size": 3569,
+      "size": 3748,
       "type": "text/markdown",
       "path": "uploads/comune/u20261130o-organigramma-ufficio.md",
       "added": "2026-11-30T20:38:47.000Z"
@@ -1796,7 +1796,12 @@
     {
       "id": "d20261130a",
       "date": "2026-11-30",
-      "text": "L'ufficio ha tre uffici: Ufficio raccolta informazioni (Vedetta, Bibliotecario, Bussola, Lente: consegna un pool ordinato con i voti ad argomenti e materiali), Redazione (Timoniere, che decide su cosa scrivere, più i ruoli di controllo: Caporedattore, Controllo di sufficienza ed etichette, Revisione, Dopo la pubblicazione) e Fabbrica (dal Lavandaio alla Pubblicazione). Niente Ufficio verifiche separato e niente ufficio dell'app. Fonti e Motore AI sono strumenti comuni, non ruoli"
+      "text": "L'ufficio ha tre dipartimenti: Dipartimento raccolta informazioni (Vedetta, Bibliotecario, Bussola, Lente: consegna un pool ordinato con i voti ad argomenti e materiali), Redazione (Timoniere, che decide su cosa scrivere, più i ruoli di controllo: Caporedattore, Controllo di sufficienza ed etichette, Revisione, Dopo la pubblicazione) e Fabbrica (dal Lavandaio alla Pubblicazione). Niente Ufficio verifiche separato e niente dipartimento dell'app. Fonti e Motore AI sono strumenti comuni, non ruoli"
+    },
+    {
+      "id": "d20261201n",
+      "date": "2026-12-01",
+      "text": "Nomi: l'ufficio è il tutto; le sue parti (Raccolta informazioni, Redazione, Fabbrica) si chiamano dipartimenti"
     }
   ],
   "archive": [
